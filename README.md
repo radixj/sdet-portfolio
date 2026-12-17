@@ -1,2 +1,5 @@
-# sdet-portfolio
-Test automation portfolio: Playwright, TypeScript, CI/CD, API and performance testing
+# SDET Portfolio
+
+John Evans, test automation and quality engineering.
+
+This repo tracks my hands-on work in Playwright with TypeScript, CI/CD with GitHub Actions, API testing, and performance testing.
